@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-run-dataset"
+version = "0.1.0"
+description = "Log every agent run as a multimodal dataset, then query it for an eval set, a demo replay and fine-tuning data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Vasundra Srinivasan" }]
+dependencies = ["lancedb>=0.13", "pyarrow>=14", "pillow>=10", "numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset"
+Repository = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset"
+Issues = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset/issues"
+
+[project.optional-dependencies]
+embed = ["sentence-transformers>=3.0"]
+dev = ["pytest"]
+
+[project.scripts]
+agentrun = "agentrun.cli:main"
+
+[tool.setuptools]
+packages = ["agentrun"]
+
+[tool.pytest.ini_options]
+addopts = "-m 'not slow'"
+markers = ["slow: uses the real embedding models (downloads ~700 MB once); run with -m slow"]
