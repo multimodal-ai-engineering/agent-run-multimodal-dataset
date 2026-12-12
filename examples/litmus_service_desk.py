@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Litmus on a tool-use agent: an IT service desk shift.
 
     python examples/litmus_service_desk.py      # logs the run, scores it, prints what it caught

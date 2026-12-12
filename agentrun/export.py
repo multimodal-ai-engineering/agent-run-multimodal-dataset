@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Turn logged runs into the three things you need on demo day."""
 
 from __future__ import annotations

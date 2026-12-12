@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """agentrun: log, index, check and export multimodal agent runs."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Genome on a voice agent: a contact center handling account changes.
 
     python examples/genome_contact_center.py    # logs 13 calls, reads each genome, prints the ranking

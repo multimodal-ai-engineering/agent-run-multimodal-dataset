@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Dash Cam on a robot: 60 seconds at 10 Hz, one near-miss, a few seconds saved.
 
     python examples/dashcam_robot.py

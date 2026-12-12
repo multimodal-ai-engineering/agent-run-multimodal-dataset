@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Log every step of an agent run into one multimodal table.
 
 One row per step, four parts on one timestamp: the INPUT the agent took in (a

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Runs offline: small fake embedders stand in for the real models."""
 
 import json
@@ -135,3 +137,21 @@ def test_redact_must_return_bytes_and_text(tmp_path):
         pass
     else:
         raise AssertionError("expected TypeError")
+
+
+def test_builtin_text_redactor():
+    from agentrun.redact import MASK, mask_text, redactor
+
+    fake_key = "sk-" + "proj-" + "abcDEF" + "0" * 20          # built at runtime so scanners don't flag the source
+    fake_aws = "AKIA" + "X" * 16
+    s = mask_text(f"key {fake_key} and {fake_aws}, "
+                  "password: hunter2, card 4242 4242 4242 4242, call 415-555-0182-99, ticket INC-4821, $42")
+    for leaked in ("sk-proj", "AKIA", "hunter2", "4242 4242", "415-555"):
+        assert leaked not in s, s
+    assert "password: " + MASK in s and "INC-4821" in s and "$42" in s
+    assert mask_text("Merino Scarf $42, order 1042") == "Merino Scarf $42, order 1042"
+
+    calls = []
+    r = redactor(image=lambda b: calls.append(b) or b"masked")
+    assert r(b"png", "pwd=abc") == (b"masked", "pwd=" + MASK)
+    assert r(b"", "x") == (b"", "x") and calls == [b"png"]   # the image hook skips empty inputs

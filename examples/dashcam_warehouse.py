@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Dash Cam on a warehouse robot: 10 Hz for 10 minutes, one forklift near-miss.
 
     python examples/dashcam_warehouse.py        # prints frames observed vs saved

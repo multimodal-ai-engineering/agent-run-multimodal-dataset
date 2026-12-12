@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Litmus on a computer-use agent: an illustrative gift-shopping run.
 
     python examples/quickstart.py

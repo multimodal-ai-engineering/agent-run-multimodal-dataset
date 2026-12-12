@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Index logged runs: score each step and read each run's genome.
 
 Per step (table steps_indexed):
@@ -96,7 +98,8 @@ def index(path: str = "runs", text=None, image=None) -> int:
     rows = db.open_table(TABLE).to_arrow().to_pylist()
     if not rows:
         return 0
-    _need_models()
+    if text is None or image is None:
+        _need_models()
     rows.sort(key=lambda r: (r["run_id"], r["step"]))
     text = text or TextEmbedder()
     image = image or ClipEmbedder()

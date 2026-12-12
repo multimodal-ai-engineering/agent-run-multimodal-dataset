@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Dash Cam: for robots and long-running agents, whose input never stops.
 
 Every decision is logged (it's small). The full-fidelity input (frames, sensor

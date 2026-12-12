@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,14 +8,14 @@ version = "0.1.0"
 description = "Log every agent run as a multimodal dataset, then query it for an eval set, a demo replay and fine-tuning data."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Vasundra Srinivasan" }]
 dependencies = ["lancedb>=0.13", "pyarrow>=14", "pillow>=10", "numpy>=1.24"]
 
 [project.urls]
 Homepage = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset"
-Repository = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset"
-Issues = "https://github.com/multimodal-ai-engineering/agent-run-multimodal-dataset/issues"
+Book = "https://www.oreilly.com/library/view/data-engineering-for/9781098190774/"
 
 [project.optional-dependencies]
 embed = ["sentence-transformers>=3.0"]

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Genome on a voice agent: nine phone orders, one call that isn't like the others.
 
     python examples/genome_voice.py

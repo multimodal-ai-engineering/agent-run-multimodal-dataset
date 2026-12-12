@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """Your agent run is a multimodal dataset. Log it, query it, ship it."""
 
 import os

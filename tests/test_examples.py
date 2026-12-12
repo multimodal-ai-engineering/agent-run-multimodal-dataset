@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Vasundra Srinivasan
 """The enterprise examples, end to end.
 
 Fast tests use a small word-overlap embedder so CI needs no model download.
